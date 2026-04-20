@@ -1,0 +1,115 @@
+:root {
+    --primary: #6366f1;
+    --secondary: #a855f7;
+    --dark: #0f172a;
+    --light: #f8fafc;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--dark);
+    color: var(--light);
+    padding-top: 70px;
+    scroll-behavior: smooth;
+}
+
+/* Navigasyon */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: rgba(15, 23, 42, 0.95);
+    position: fixed;
+    width: 80%;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); }
+
+nav ul { display: flex; list-style: none; margin: 0; padding: 0; }
+nav ul li a { color: white; text-decoration: none; margin-left: 20px; font-size: 0.9rem; transition: 0.3s; }
+nav ul li a:hover { color: var(--primary); }
+
+/* Hero Alanı */
+.hero, .hero-sub {
+    height: 80vh;
+    background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), 
+                url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1, .hero-sub h1 { 
+    font-size: 3.5rem; 
+    margin-bottom: 20px; 
+    background: linear-gradient(to right, #6366f1, #a855f7); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+}
+
+/* Butonlar */
+.btn-primary { background: var(--primary); padding: 15px 30px; border-radius: 50px; color: white; text-decoration: none; font-weight: bold; transition: 0.3s; display: inline-block; }
+.btn-secondary { border: 2px solid var(--secondary); padding: 13px 28px; border-radius: 50px; color: white; text-decoration: none; margin-left: 15px; transition: 0.3s; display: inline-block; }
+.btn-primary:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(99, 102, 241, 0.4); }
+
+/* Kartlar ve Modüller */
+.courses { padding: 80px 10%; text-align: center; }
+.course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 50px; }
+
+.course-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.course-card:hover { 
+    transform: translateY(-10px); 
+    border-color: var(--primary); 
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.course-card .icon { font-size: 3.5rem; margin-bottom: 20px; display: block; }
+
+/* Detay Sayfası İçerik Kutusu */
+.content-detail { padding: 80px 10%; max-width: 900px; margin: 0 auto; }
+.detail-box { 
+    background: rgba(255, 255, 255, 0.03); 
+    padding: 50px; 
+    border-radius: 30px; 
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+}
+
+ul.list { list-style: none; padding: 0; margin: 30px 0; }
+ul.list li { 
+    padding: 15px 20px; 
+    background: rgba(255, 255, 255, 0.02); 
+    margin-bottom: 12px; 
+    border-radius: 12px; 
+    border-left: 5px solid var(--primary);
+    font-size: 1.1rem;
+}
+
+/* Hakkımızda Bölümü */
+.about-section { padding: 100px 10%; background: #0f172a; }
+.about-container { display: flex; align-items: center; gap: 60px; flex-wrap: wrap; }
+.about-text { flex: 1; min-width: 300px; }
+.about-image { flex: 1; min-width: 300px; }
+.about-image img { width: 100%; border-radius: 25px; box-shadow: 0 25px 50px rgba(0,0,0,0.5); }
+
+.stats { display: flex; gap: 40px; margin-top: 40px; }
+.stat-item span { font-size: 2.5rem; font-weight: bold; color: var(--primary); display: block; }
+.stat-item p { margin: 5px 0 0; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; font-size: 0.8rem; }
